@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dynamic Statement Page</title>
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+ 
+<body class="bg-light">
+ 
+<div class="container mt-5">
+  <div class="card p-4 shadow">
+ 
+    <h3 class="mb-4">Dynamic Statement Page</h3>
+ 
+    <table class="table table-bordered text-center align-middle">
+      <thead class="table-darkpack">
+        <tr>
+          <th>TxnId</th>
+          <th>Date</th>
+          <th>Header</th>
+          <th>Credit</th>
+          <th>Debit</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+ 
+      <tbody>
+        <tr>
+          <td>-</td>
+          <td><input type="date" id="date" class="form-control"></td>
+          <td><input type="text" id="header" class="form-control"></td>
+          <td><input type="number" id="credit" class="form-control"></td>
+          <td><input type="number" id="debit" class="form-control"></td>
+          <td>
+            <button class="btn btn-success" id="addBtn">ADD</button>
+          </td>
+        </tr>
+      </tbody>
+ 
+      <tbody id="dataBody"></tbody>
+    </table>
+ 
+    <div class="d-flex justify-content-between">
+      <div id="totals"></div>
+      <div id="balance"></div>
+    </div>
+ 
+  </div>
+</div>
+ 
+<script src="../dist/lib/script.js"></script>
+ 
+</body>
+</html>
